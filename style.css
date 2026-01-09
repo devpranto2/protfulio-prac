@@ -1,0 +1,38 @@
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+}  
+.navlinks a{
+    font-size: 1.2rem;
+    padding-right: 20px;
+    
+}
+.nav-logo span{
+    color: orangered;
+}
+.navlinks{
+    margin-top: 25px;
+}
+.header{
+    background-color:#FFF8F3 ;
+    
+} 
+.navbtn{
+    padding:7px 15px;
+    font-size: 1rem;
+    background-color: orange;
+    border: 2px solid rgb(237, 157, 9);
+    border-radius: 5px;
+    color: white;
+}
